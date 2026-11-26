@@ -1,4 +1,6 @@
+
 # ✨ NOVA — Modern Python Website
+<img width="1902" height="948" alt="image" src="https://github.com/user-attachments/assets/70ffcc25-1716-4f6d-8843-ae692102c420" />
 
 A beautiful, modern, and responsive landing page built entirely with **Python in a single file**.
 
