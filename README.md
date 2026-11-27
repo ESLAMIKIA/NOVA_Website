@@ -8,7 +8,6 @@ NOVA features a premium dark interface, purple and cyan gradients, glassmorphism
 
 ## 🌌 Preview
 
-A modern futuristic design featuring:
 - Dark background with purple and cyan ambient lighting
 - Animated gradient orb
 - Glassmorphism dashboard cards
